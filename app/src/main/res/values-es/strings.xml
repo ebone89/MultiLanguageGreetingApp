@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aplicación de Saludos</string>
+    <string name="greeting_english">Hello, Welcome!</string>
+    <string name="greeting_spanish">¡Hola, Bienvenido!</string>
+    <string name="language_label">Idioma del dispositivo:</string>
+    <string name="detected_language">Español</string>
+    <string name="message_english">Your device is set to English. Have a great day!</string>
+    <string name="message_spanish">Tu dispositivo está en español. ¡Que tengas un buen día!</string>
+    <string name="button_label">Actualizar saludo</string>
+</resources>
